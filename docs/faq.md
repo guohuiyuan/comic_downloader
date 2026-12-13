@@ -6,7 +6,7 @@ A: Comic Downloader 是一个轻量级命令行工具，用于从多个中文漫
 
 ## Q: 如何安装？
 
-A: 从 [Releases 页面](https://github.com/fjcanyue/comic_downloader/releases/latest) 下载可执行文件，或从源码通过 `uv sync` 安装。
+A: 按[安装指南](install.md)从源码运行 `uv sync`，也可以在 [Releases 页面](https://github.com/guohuiyuan/comic_downloader/releases) 查看可用版本。
 
 ## Q: 如何使用？
 

@@ -10,7 +10,7 @@ description: 用本机 comic_downloader 搜索漫画、按指定版本下载卷�
 用户通过链接要求安装时，先检查当前工具的用户技能目录是否已有 `comic-library/SKILL.md`。Claude Code 的目录是 `~/.claude/skills/`，Codex、OpenCode 和 goose 用 `~/.agents/skills/`。文件末尾若有“本机启动参数”，用该数组调用 `--help` 验证可用后直接继续。首次安装或用户要求更新时，在任意工作目录执行：
 
 ```shell
-uv run --no-project https://raw.githubusercontent.com/fjcanyue/comic_downloader/main/scripts/install_chat.py --client codex
+uv run --no-project https://raw.githubusercontent.com/guohuiyuan/comic_downloader/main/scripts/install_chat.py --client codex
 ```
 
 把 `codex` 替换成当前客户端的 `claude`、`codex`、`opencode` 或 `goose`。命令需要 uv，在用户要求安装而本机缺少 uv 时，可按 [uv 官方安装说明](https://docs.astral.sh/uv/getting-started/installation/) 准备。成功后读取 stdout JSON 中的 `skill` 文件，立即使用 `command` 参数数组执行同一条消息中的漫画请求。当前对话无需等待客户端重新扫描技能。

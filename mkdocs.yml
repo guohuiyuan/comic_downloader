@@ -1,10 +1,10 @@
 site_name: Comic Downloader
 site_description: Effortlessly download comics via this lightweight, single-threaded command-line tool
 site_author: fjcanyue
-site_url: https://github.com/fjcanyue/comic_downloader
-repo_name: fjcanyue/comic_downloader
-repo_url: https://github.com/fjcanyue/comic_downloader
-edit_uri: blob/master/docs
+site_url: https://github.com/guohuiyuan/comic_downloader
+repo_name: guohuiyuan/comic_downloader
+repo_url: https://github.com/guohuiyuan/comic_downloader
+edit_uri: edit/main/docs/
 copyright: 'Copyright &copy; fjcanyue 2025 present'
 
 docs_dir: docs
@@ -120,7 +120,7 @@ markdown_extensions:
       social_url_shorthand: true
       normalize_issue_symbols: true
       provider: github
-      user: fjcanyue
+      user: guohuiyuan
       repo: comic_downloader
   - pymdownx.mark:
   - pymdownx.progressbar:
@@ -145,7 +145,7 @@ extra:
     provider: mike
   social:
     - icon: fontawesome/brands/github-alt
-      link: https://github.com/fjcanyue
+      link: https://github.com/guohuiyuan
     - icon: fontawesome/solid/blog
       link: https://fjcanyue.github.io
 extra_css:

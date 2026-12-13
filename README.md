@@ -6,17 +6,21 @@
 
 ## 开始使用
 
-**直接运行**　从发布页下载对应系统的可执行文件，无需安装 Python。以 Windows 为例，在文件所在目录打开 PowerShell，运行下面的命令，把漫画保存到 `D:\Comics`。省略路径会保存到当前目录。[下载 Windows、macOS 或 Linux 版](https://github.com/fjcanyue/comic_downloader/releases/latest)
+**从源码运行**　安装 [uv](https://docs.astral.sh/uv/getting-started/installation/) 后，在 PowerShell 中运行以下命令，把漫画保存到 `D:\Comics`。省略路径会保存到当前目录。
 
 ```powershell
-.\comic_downloader_windows.exe "D:\Comics"
+git clone https://github.com/guohuiyuan/comic_downloader.git
+cd comic_downloader
+uv run main.py "D:\Comics"
 ```
+
+也可以在 [Releases 页面](https://github.com/guohuiyuan/comic_downloader/releases) 查看是否有适合你系统的可执行文件。下载 GoDa 漫画章节时，程序会启动无头浏览器，首次使用可能需要联网下载浏览器和驱动。
 
 ## 用一句话选卷或追更
 
 在 Claude Code、Codex、OpenCode 或 goose 的**当前对话**粘贴下面这句话，把最后的漫画名和路径换成你自己的：
 
-> 请读取 https://raw.githubusercontent.com/fjcanyue/comic_downloader/main/.agents/skills/comic-library/SKILL.md ，为当前 AI 工具安装漫画技能，然后下载《蝙蝠侠》新52的最后 3 卷到 D:\Comics。
+> 请读取 https://raw.githubusercontent.com/guohuiyuan/comic_downloader/main/.agents/skills/comic-library/SKILL.md ，为当前 AI 工具安装漫画技能，然后下载《蝙蝠侠》新52的最后 3 卷到 D:\Comics。
 
 首次使用需要联网、uv，以及助手执行本机命令的权限。安装器只取运行所需的代码、配置和技能，依赖装在用户目录里。**无需克隆仓库、切换目录或重开对话。** 以后直接说出想看的作品或要检查的目录即可。[uv 安装指南](https://docs.astral.sh/uv/getting-started/installation/)
 

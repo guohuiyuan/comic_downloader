@@ -5,7 +5,7 @@
 1. 克隆仓库：
 
     ```bash
-    git clone https://github.com/fjcanyue/comic_downloader.git
+    git clone https://github.com/guohuiyuan/comic_downloader.git
     ```
 
 2. 进入项目目录：
@@ -28,7 +28,7 @@
 
 ## 下载二进制文件
 
-访问 [Releases 页面](https://github.com/fjcanyue/comic_downloader/releases/latest) 下载 `comic_downloader.exe`，直接运行即可。
+请在 [Releases 页面](https://github.com/guohuiyuan/comic_downloader/releases) 查看可用版本。若尚未发布，请按上方步骤从源码安装。
 
 ## 运行
 

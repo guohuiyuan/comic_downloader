@@ -22,7 +22,7 @@ from pathlib import Path, PurePosixPath
 from urllib.error import HTTPError, URLError
 from urllib.request import urlopen
 
-REPOSITORY = 'fjcanyue/comic_downloader'
+REPOSITORY = 'guohuiyuan/comic_downloader'
 API = f'https://api.github.com/repos/{REPOSITORY}'
 RAW = f'https://raw.githubusercontent.com/{REPOSITORY}'
 SKILL = '.agents/skills/comic-library/SKILL.md'
