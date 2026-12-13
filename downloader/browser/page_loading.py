@@ -240,7 +240,7 @@ class PageLoader:
     def _record_browser_failure_diagnostics(
         self, browser: Any, request: PageLoadRequest, error: Exception, attempt: int
     ) -> dict[str, str | None]:
-        base_path = self._diagnostic_base_path(request)
+        base_path = self._diagnostic_base_path(request, attempt)
         html_path = self._save_page_source_diagnostic(browser, base_path)
         screenshot_path = self._save_screenshot_diagnostic(browser, base_path)
         metadata = {
@@ -264,7 +264,7 @@ class PageLoader:
             'metadata': metadata_path,
         }
 
-    def _diagnostic_base_path(self, request: PageLoadRequest) -> Path:
+    def _diagnostic_base_path(self, request: PageLoadRequest, attempt: int) -> Path:
         diagnostic_dir = Path(request.diagnostics_dir or 'seleniumbase_diagnostics')
         diagnostic_dir.mkdir(parents=True, exist_ok=True)
         slug = re.sub(r'[^A-Za-z0-9_-]+', '_', request.url.split('?', 1)[0]).strip('_')
@@ -272,7 +272,7 @@ class PageLoader:
         url_hash = hashlib.sha256(request.url.encode('utf-8')).hexdigest()[:10]
         timestamp = time.strftime('%Y%m%d-%H%M%S')
         unique_suffix = f'{time.time_ns() % 1_000_000_000:09d}'
-        return diagnostic_dir / f'{timestamp}-{unique_suffix}-{slug}-{url_hash}'
+        return diagnostic_dir / f'{timestamp}-{unique_suffix}-attempt{attempt}-{slug}-{url_hash}'
 
     def _save_page_source_diagnostic(self, browser: Any, base_path: Path) -> str | None:
         try:

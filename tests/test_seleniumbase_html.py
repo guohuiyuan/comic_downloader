@@ -518,6 +518,8 @@ def test_seleniumbase_html_retry_records_diagnostics_before_success(monkeypatch,
 
 
 def test_seleniumbase_context_enter_failure_records_metadata_diagnostics(monkeypatch, tmp_path):
+    # Windows can report the same timestamp for both attempts.
+    monkeypatch.setattr(page_loading_module.time, 'time_ns', lambda: 123)
     contexts = []
     sleep_calls = []
 
