@@ -17,6 +17,7 @@ from prompt_toolkit.layout import (
     FloatContainer,
     HSplit,
     Layout,
+    ScrollOffsets,
     VSplit,
     Window,
 )
@@ -97,6 +98,7 @@ class SearchBrowser:
         self.detail = Window(
             self.detail_control,
             wrap_lines=False,
+            scroll_offsets=ScrollOffsets(top=1, bottom=1),
             right_margins=[ScrollbarMargin()],
             always_hide_cursor=True,
         )
